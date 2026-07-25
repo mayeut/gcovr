@@ -285,6 +285,18 @@ jobs:
             gcc: gcc-11
             python-version: '3.14'
             upload-app: true
+          - os: ubuntu-24.04
+            gcc: gcc-13
+            python-version: '3.14'
+          - os: ubuntu-24.04
+            gcc: gcc-13
+            python-version: '3.15-dev'
+          - os: ubuntu-24.04-arm
+            gcc: gcc-13
+            python-version: '3.14'
+          - os: ubuntu-24.04-arm
+            gcc: gcc-13
+            python-version: '3.15-dev'
 
           # Test minimum and maximum Python version on Windows.
           - os: windows-2022
