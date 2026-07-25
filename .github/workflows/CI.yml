@@ -291,11 +291,17 @@ jobs:
           - os: ubuntu-24.04
             gcc: gcc-13
             python-version: '3.15-dev'
+          - os: ubuntu-26.04
+            gcc: gcc-15
+            python-version: '3.15-dev'
           - os: ubuntu-24.04-arm
             gcc: gcc-13
             python-version: '3.14'
           - os: ubuntu-24.04-arm
             gcc: gcc-13
+            python-version: '3.15-dev'
+          - os: ubuntu-26.04-arm
+            gcc: gcc-15
             python-version: '3.15-dev'
 
           # Test minimum and maximum Python version on Windows.
