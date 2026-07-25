@@ -24,7 +24,7 @@ runs:
       run: sudo apt update
       shell: bash
     - if: ${{ startsWith(inputs.os,'ubuntu-') && (inputs.gcc != '')}}
-      run: sudo apt-get install -y make ninja-build ${{ inputs.gcc }} $(echo ${{ inputs.gcc }} | sed -e 's/gcc/g\+\+/') libxml2-utils
+      run: sudo apt-get install -y make ninja-build ${{ inputs.gcc }} $(echo ${{ inputs.gcc }} | sed -e 's/gcc/g\+\+/') libxml2-utils libxml2-dev libxslt1-dev
       shell: bash
 
     # ------------------------------ Windows ------------------------------
